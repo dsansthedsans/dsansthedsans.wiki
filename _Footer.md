@@ -1,1 +1,1 @@
-oi
+Begin reading: [Creatoure](https://github.com/dsansthedsans/dsansthedsans/wiki/CREATURES)
